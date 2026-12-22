@@ -6,7 +6,7 @@
     "@emotion/react": "^11.1.4",
     "@emotion/styled": "^10.0.27",
     "@fontsource/material-icons": "^4.1.0",
-    "@testing-library/jest-dom": "^5.11.4",
+    "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^11.1.0",
     "@testing-library/user-event": "^12.1.10",
     "@types/jest": "^26.0.15",
@@ -53,7 +53,7 @@
   },
   "devDependencies": {
     "@storybook/addon-actions": "^6.1.15",
-    "@storybook/addon-essentials": "^6.5.16",
+    "@storybook/addon-essentials": "^8.6.14",
     "@storybook/addon-links": "^6.5.16",
     "@storybook/node-logger": "^6.1.15",
     "@storybook/preset-create-react-app": "^3.1.5",
